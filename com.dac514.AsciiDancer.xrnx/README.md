@@ -18,7 +18,7 @@ The window can stay open while you work. It never changes size.
 - **On the beat.** Each frame comes from the playback position, so loops, jumps
   and tempo changes stay on the beat. The body dips on each beat, and the text
   gets brighter.
-- **Seven moves.** Groove, sway, shuffle, twist, disco point, raise the roof and
+- **Moves.** Groove, sway, shuffle, twist, disco point, raise the roof and
   spin. The name of the current move is shown under the dancer.
 - **Quiet or busy.** The dancer counts the notes in your patterns. Quiet parts
   get calm moves such as groove and sway. Busy parts get bigger moves such as
