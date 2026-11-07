@@ -2,11 +2,11 @@
 <RenoiseScriptingTool doc_version="0">
   <ApiVersion>6.2</ApiVersion>
   <Id>com.dac514.AsciiDancer</Id>
-  <Version>1.00</Version>
+  <Version>1.01</Version>
   <Author>Dac Chartrand [dac.chartrand@gmail.com]</Author>
   <Name>ASCII Dancer</Name>
-  <Category>Workflow</Category>
-  <Description>A Renoise tool built from the ReSlop starter kit.</Description>
+  <Category>Live</Category>
+  <Description>An ASCII dancer that moves to your song. It follows the beat at any tempo and picks bigger moves for busy patterns.</Description>
   <Platform>Windows, Mac, Linux</Platform>
   <License>MIT</License>
   <DocumentationPath>README.md</DocumentationPath>

@@ -1,26 +1,48 @@
 # ASCII Dancer
 
-A Renoise tool built from the [ReSlop](https://github.com/dac514/reslop) starter kit.
+ASCII Dancer opens a small window with a dancer made of text characters. Press
+play and it dances to your song. Press stop and it stands still and waits.
 
-## What it does
+The dancer does not listen to the audio. Renoise does not give tools the audio
+level, so the dancer reads the transport and the notes in your patterns instead.
 
-Adds **Tools > ASCII Dancer...** to the main menu (and a bindable shortcut under
-*Global > Tools > Show ASCII Dancer*). The dialog is a small stage with an
-ASCII-art dancer:
+## Opening it
 
-- While the song is stopped the dancer rests in an idle pose.
-- While it plays, the dancer follows the song: moves are chosen per bar from
-  the song position and how busy the pattern is (note-ons per beat), the body
-  squashes on each beat, dense lines trigger accents (jumps, hands up), and the
-  text brightens with every beat.
-- Extreme tempos are folded into a danceable range: above ~160 BPM the dancer
-  steps in half-time (quarter-time, ... for faster), below 80 BPM in
-  double-time, with hysteresis so it does not flicker between modes. The
-  status line shows the song BPM and the mode; the caption names the move.
-- Every frame has the same character width and height, so the window never
-  resizes or reflows.
+- Choose *Tools > ASCII Dancer...* in the main menu.
+- Or assign a key to *Global > Tools > Show ASCII Dancer* in *Edit > Preferences > Keys*.
+
+The window can stay open while you work. It never changes size.
+
+## How it dances
+
+- **On the beat.** Each frame comes from the playback position, so loops, jumps
+  and tempo changes stay on the beat. The body dips on each beat, and the text
+  gets brighter.
+- **Seven moves.** Groove, sway, shuffle, twist, disco point, raise the roof and
+  spin. The name of the current move is shown under the dancer.
+- **Quiet or busy.** The dancer counts the notes in your patterns. Quiet parts
+  get calm moves such as groove and sway. Busy parts get bigger moves such as
+  raise the roof and spin. A move usually lasts two bars or more.
+- **Accents.** When three or more notes start on the same line, the dancer may
+  jump or put its hands up for a moment.
+- **Any tempo.** The dancer steps at 80 to 160 BPM. Faster songs make it dance in
+  half-time or quarter-time. Slower songs make it dance in double-time. It keeps
+  a mode until the tempo moves well outside that range, so it does not switch
+  back and forth. The line above the dancer shows the BPM and the mode.
+- **Easy to follow.** Each frame stays on screen for at least 80 ms, even at very
+  high tempos.
+
+Muted tracks and hidden note columns are not counted.
 
 ## Install
 
-Drag `com.dac514.AsciiDancer.xrnx` onto Renoise, or copy this folder into the
-`Scripts/Tools` folder of your Renoise preferences directory.
+Drag `com.dac514.AsciiDancer.xrnx` onto Renoise. Renoise 3.5 or newer is needed.
+
+## Changes in 1.01
+
+- The tool page on renoise.com now has a cover image and a thumbnail.
+- This page now describes the tool. The dancer is the same as in 1.00.
+
+## Changes in 1.00
+
+- First release.
